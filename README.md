@@ -15,7 +15,7 @@ Every attack is run, logged, detected, and mapped to MITRE ATT&CK.
 ## Roadmap
 
 - [x] Week 1: Lab network and attacker machine
-- [ ] Week 2: Active Directory (DC01 + WS01)
+- [x] Week 2: Active Directory (DC01 + WS01)
 - [ ] Week 3: Wazuh SIEM + Sysmon logging
 - [ ] Week 4: Kerberoasting: attack + detection
 - [ ] Weeks 5-6: Password spraying, AS-REP roasting, DCSync
